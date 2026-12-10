@@ -48,7 +48,7 @@ The Power BI dashboard presents important information and insights through inter
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/your-repository-name.git
+   https://github.com/gopaldeotare16/Customer_Behavior_Analysis.git
    ```
 
 2. Open the project folder.
@@ -70,4 +70,4 @@ Name: Gopal Deotare
 Data Analytics | Python | SQL | Power BI | Excel
 
 - GitHub: [Your GitHub Profile](https://github.com/your-username)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
+- LinkedIn: https://www.linkedin.com/in/gopal-deotare
