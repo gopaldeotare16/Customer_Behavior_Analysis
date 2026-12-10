@@ -69,5 +69,5 @@ Name: Gopal Deotare
 
 Data Analytics | Python | SQL | Power BI | Excel
 
-- GitHub: [Your GitHub Profile](https://github.com/your-username)
+- GitHub: https://github.com/gopaldeotare16
 - LinkedIn: https://www.linkedin.com/in/gopal-deotare
